@@ -1,5 +1,7 @@
 # Typst test corpus
 
+[![CI](https://img.shields.io/github/actions/workflow/status/sagikazarmark/typst-editor-corpus/ci.yaml?style=flat-square&label=CI)](https://github.com/sagikazarmark/typst-editor-corpus/actions/workflows/ci.yaml)
+
 Frozen source files and complete starter projects for testing Typst editors.
 The model inputs and integrity checks work offline. Browser projects also
 need a one-time font download. No editor, Rust, Node.js or system font
