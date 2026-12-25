@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="286.15pt" height="291.78pt" viewBox="0 0 286.15 291.78">
+  <title>Open book — test illustration</title>
+  <g transform="translate(143.075 145.89)" fill="none" stroke="#203c51" stroke-linejoin="round" stroke-linecap="round">
+    <circle r="126" stroke-width="3"/>
+    <circle r="116" stroke-width="1"/>
+    <path d="M-78-30V50Q-42 44 0 60Q42 44 78 50V-30" stroke-width="6"/>
+    <path d="M0-20Q-30-45-65-43V33Q-30 32 0 51Q30 32 65 33V-43Q30-45 0-20V51Z" stroke-width="5"/>
+    <path d="M-48-21Q-31-19-16-10M-48-4Q-31-2-16 7M-48 13Q-31 15-16 24M48-21Q31-19 16-10M48-4Q31-2 16 7M48 13Q31 15 16 24" stroke-width="3"/>
+    <path d="M0-93Q3-67 24-64Q3-61 0-35Q-3-61-24-64Q-3-67 0-93Z" fill="#ae7834" stroke="none"/>
+    <path d="M-24 79H24" stroke="#ae7834" stroke-width="4"/>
+  </g>
+</svg>

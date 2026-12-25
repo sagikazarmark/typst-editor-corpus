@@ -1,0 +1,20 @@
+[package]
+name = "metropole-report"
+version = "0.2.0"
+compiler = "0.15.0"
+entrypoint = "lib.typ"
+repository = "https://codeberg.org/haydn/metropole-report"
+authors = ["Haydn Trowell"]
+license = "GPL-3.0-or-later"
+description = "Swiss Design-inspired reports."
+keywords = ["report", "swiss", "modernist", "typography"]
+categories = ["report"]
+exclude = ["example"]
+
+[template]
+path = "template"
+entrypoint = "main.typ"
+thumbnail = "thumbnail.png"
+
+[tool.Typesetter]
+name = "Metropole"

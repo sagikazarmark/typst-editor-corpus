@@ -1,0 +1,5 @@
+*.json text eol=lf
+*.py text eol=lf
+# Preserve upstream bytes, including CRLF, and keep vendor data out of language statistics.
+data/** -text -whitespace linguist-vendored
+replacements/** -text

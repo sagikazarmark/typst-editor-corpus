@@ -1,0 +1,415 @@
+{
+  "typesetter": {
+    "fonts": ["Roboto Flex", "Source Code", "Source Sans", "Source Serif"],
+    "revision": "17839153ccc8d26d326df0469de760a669e34d99",
+    "sha256": "9ec260a1ea639b5c6a4028bbe7009ab86544d7bd3e44de15ce833d37fe1dd221"
+  },
+  "liberation": {
+    "version": "2.1.5-1",
+    "sha256": "35ffaa54f117e633e89a5da89af235a073b34dbe582726fbf6989568f7fd9bda"
+  },
+  "googleFonts": {
+    "revision": "8b0a1d0f5983c89bc2b93f1b5fb55f9e252744b5",
+    "files": [
+      {
+        "family": "Amiri", "path": "amiri/Amiri-Regular.ttf",
+        "licenseSha256": "72de68e5954f4fdd24702292ef5a32f003ca960ec9330dc86e5eefb5dffb9b22",
+        "sha256": "ab391c4147d054c48976e98322ad0eefe1427aa0e0502a12a4c75d80a70cfcd7"
+      },
+      {
+        "family": "Noto Sans SC", "path": "notosanssc/NotoSansSC%5Bwght%5D.ttf",
+        "licenseSha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9",
+        "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da"
+      },
+      {
+        "family": "Vollkorn", "path": "vollkorn/Vollkorn%5Bwght%5D.ttf",
+        "licenseSha256": "53f9c99fa3d47f7d632a42ee7bab4a834a60a744f6026d676c3a223cef2b2ef3",
+        "sha256": "4ebef434f76f80286204840354a84db79a0dc3c87deeeb791e015b70b2ade49d"
+      },
+      {
+        "family": "Inter", "path": "inter/Inter%5Bopsz,wght%5D.ttf",
+        "licenseSha256": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57",
+        "sha256": "29160a80ff49ddcab2c97711247e08b1fab27a484a329ce8b813d820dc559031"
+      },
+      {
+        "family": "JetBrains Mono", "path": "jetbrainsmono/JetBrainsMono%5Bwght%5D.ttf",
+        "licenseSha256": "b2fe5e8987594e9ffd1d2ca52a2f5d73eb8335243893c5d6254b5ad69269591d",
+        "sha256": "48715a42ec242c21e9f02692891e147d022299a52e48d5e413e1a942193ffeda"
+      },
+      {
+        "family": "Lato", "path": "lato/Lato-Regular.ttf",
+        "licenseSha256": "74ba064d03f1f1c4a952da936c3eb71866c34404916734de3cae73b34357e59e",
+        "sha256": "d636e4683231f931eda222d588e944d082bfd3bdba02f928bee461c0f185b251"
+      },
+      {
+        "family": "Noto Sans TC", "path": "notosanstc/NotoSansTC%5Bwght%5D.ttf",
+        "licenseSha256": "1c05c68c34f9708415aada51f17e1b0092d2cea709bf4a94cd38114f9e73d7d9",
+        "sha256": "864727d210d54f2537bbe23b3a839436c3992af72de9322af5270897246bd44f"
+      },
+      {
+        "family": "Noto Serif SC", "path": "notoserifsc/NotoSerifSC%5Bwght%5D.ttf",
+        "licenseSha256": "5e0da210fb04058a8c0087985d2d456b931c2579811a49655721d3cf0c36b6d6",
+        "sha256": "050080d9255a86808f2945bffac582b31ef32bc36411ce29563b4961670c66f9"
+      },
+      {
+        "family": "Noto Serif KR", "path": "notoserifkr/NotoSerifKR%5Bwght%5D.ttf",
+        "licenseSha256": "5e0da210fb04058a8c0087985d2d456b931c2579811a49655721d3cf0c36b6d6",
+        "sha256": "11f8d5de6f1b79195efba3828aaa2ec95c1178f5ae976fb23c8d53250a9938f3"
+      },
+      {
+        "family": "Cinzel", "path": "cinzel/Cinzel%5Bwght%5D.ttf",
+        "licenseSha256": "f2b3029aba64c378bf0963b62945eee15e564fe4330b934c8f2eb058282b5e83",
+        "sha256": "f4d83d34d1f6c741193e4acf4b3dff9531e5a67b6aa65228d00a7db72a4e0f34"
+      },
+      {
+        "family": "Alice", "path": "alice/Alice-Regular.ttf",
+        "licenseSha256": "ef643b6b82fb5c2ce056e27b6bf6908433a785bbb6ee6dc23c4739743f063e54",
+        "sha256": "8212c40f10b306af9b82272ae68314de6964522b6dabf6abdaff647e74ac8b58"
+      },
+      {
+        "family": "Noto Serif JP", "path": "notoserifjp/NotoSerifJP%5Bwght%5D.ttf",
+        "licenseSha256": "5e0da210fb04058a8c0087985d2d456b931c2579811a49655721d3cf0c36b6d6",
+        "sha256": "2fd527ba12b6a44ec30d796d633360da0aeba6c5d4af1304ce12bb4dc15a7dfc"
+      },
+      {
+        "family": "Open Sans", "path": "opensans/OpenSans%5Bwdth,wght%5D.ttf",
+        "licenseSha256": "fbbbcfef55318de350562559b671360de6d597112ecc5c73881b05092db89602",
+        "sha256": "36643644f318a812aab2d2ed3bb98f8cf0872527f835fe9398d95fe6b9adb878"
+      }
+    ]
+  },
+  "dependencies": {
+    "algorithmic:1.0.7": "2929c917f6e182aab9fc9b084c8ed49d4fb658efc14516e3640d3726404a8ad8",
+    "cades:0.3.1": "b6dbb30248ab4978425c62652ee8ce0921a799c99d51c67791d48a61e31ea441",
+    "cetz:0.5.2": "77cf8490114ae04c6e665a11efa691d284a0cadb9719771b5708c1197292f23f",
+    "codly-languages:0.1.10": "0a3d6c542fc47ad5ec596dbf11b5ee7b7b5bdfae93704f6d0399a8342c96d2b8",
+    "codly:1.3.0": "355a8afca97ec28b23110fe1fa1d33dcc98d99ef8b93fc1a29e2ec2c78a6f6cb",
+    "codly:2.0.0": "44f3e3cf26fca483f0e682f0159c5026af0a2dd22e55703a6bb2d4e337d5915e",
+    "elembic:1.1.1": "e3a8ec6b2ad5f43d93ae31dd5742de7256c57719675636179cd818f26ca7bb88",
+    "equate:0.3.3": "e229862ffbd43241e57a3212baf1813acbfe034827cb99606ec6d62632592af8",
+    "great-theorems:0.1.1": "791bd053658f96b02f69d0f15ee7800fed52102959b067d6a8a09552b639419e",
+    "great-theorems:0.1.2": "0aa641a7ea147fe4f2359168d2374b40caff08ed2342ec0873e92d2a0766d3c7",
+    "hydra:0.6.2": "dfb8d4be7cb8667e289d80f9fded3533384008df15fb1817f2625fc5a86304ed",
+    "hydra:0.6.3": "9086250c10ca44618ef33b20b378b424f3d0d62b11b400a82826e07445f0d3ac",
+    "i-figured:0.2.4": "850adeabf243ad6f1887aea0604ea17a639562b4cb4cc20f4c9412589328a312",
+    "ibanator:0.1.0": "7af25b3ce3aaea52f57a4bda20288f6604f834c3018bd34a8a2553d43d8426b4",
+    "icu-datetime:0.2.2": "5db91117380941b729eede4a485a1504bd61636f7cf55c131765c3d8405f7014",
+    "jogs:0.2.4": "b653a1874492a6ffebb5ff894d0ca06d3523a1b8721eea2bc32034d8562ecb45",
+    "lilaq:0.6.0": "41e7839e9e4eaf5c0b5ec93f23d387233bce439fe226326b06c2fa01f2fc251f",
+    "linguify:0.4.2": "77644aeba1cb281147b1b04a660f7d006efc35596cbf5d79cd8679ea46336964",
+    "marginalia:0.3.1": "02ee37fb46ad17744f6d496616f7df1b96c1718871e405cc735d9fa4253be718",
+    "nexus-tools:0.1.0": "22e17f18cefb515874a9e50cd15e06af2281af788b52eb7f830c0e7197339546",
+    "numbly:0.1.0": "e349be2ff133f3b7154f97462e73862ee31de613e506ef06964069a35756ff12",
+    "octique:0.1.1": "b0280913b3c5ac450185fed9e2bb73f40642d79fc267fdb6a327190d5632fa0f",
+    "oxifmt:1.0.0": "7d17a1fc8ad01740ec3cb2b03c7360a4225ff9318e5710765fa98ea6fd59594f",
+    "pointless-size:0.1.2": "335e55c458d45fac269a476d3e6de3f50dae54c43307512c3d136659fe0d5967",
+    "rich-counters:0.2.2": "cd8135951c8e90176302edb1dfea5c3d75f0b7460b3e1bbc23377c97d57a653d",
+    "scienceicons:0.1.0": "05d9972ee076acc0c7282ab700e8a8e5dac39cbdd0e596df68a450997f895599",
+    "showybox:2.0.4": "2d415e38ad85143bb0ca7a41f47cdcbbf3186a002a9c637ce3df7ced7125858f",
+    "suboutline:0.3.1": "be8a5eb10d53a650d189ea4ad62d3c042630456f02524d47203d58d361039cb0",
+    "subpar:0.2.2": "aca8c332adee282389ad23d16b05bd257bbd7d8595d06175bb6a3640330c0c06",
+    "swank-tex:0.1.0": "6846e62ae9f46bff0deab81dc8f6985c71b43208279a4ea258334cffaf4578ae",
+    "theorion:0.6.0": "b2da43c509f6efbe981a7f5b61d5d9254c020e9a5111ae3a533b988210b8f3ab",
+    "tiptoe:0.4.0": "1be772c335902a7554b5164a5a4145bfd886867ac1b26478b74d5e4bf9eb6b3f",
+    "touying:0.5.5": "d78bbd83ccfbe70a09f2d91a4a8249627616f31dc3504264374a0a9f86ad126b",
+    "touying:0.7.3": "66275604264911f32cd8ddbab6347ff0ff118f00295894d9faef73b1c45fa748",
+    "touying:0.7.4": "7ab85405a6327533f530ac70206721032e364c9ca900fabc324952ae0c0b528b",
+    "touying:0.8.1": "fdd38f88b190a88ff42c9908dcf25c8085c9f206ecd2753f85215596e80b9e92",
+    "transl:0.2.0": "681f8ff9cce0b3d361a9d4aa4512298ce14216a9b68ee975dd8961417f6d0cdf",
+    "typslides:1.4.0": "cd760dddf35bc367ca770fbabdf437390cd7fee205b3204d88118220a25fa28f",
+    "unichar:0.4.0": "fe25d22b178bdddbc2db9488f1b1adbba94f65d38b79df6ab38689bf9982b043",
+    "uniwarn:0.1.1": "68247432dab1b165c16055411c0f0ec154a63d7fcf5ef0f65906269695d368ea",
+    "zebraw:0.6.1": "237933db9dc8d2a9b33ef388d032d1d8b93abef20122cd8f3f972aecceb047c3",
+    "zero:0.6.1": "87ffec0d591551ab5d1465c40582e4441876dd8f70ef88a2d577297f5977768f",
+    "zero:0.7.1": "1ba20eb40b859c9d6221a6b05d7eb94eb23203c749f74b48814ed2e64d4771e0",
+    "zh-kit:0.1.0": "c3dbde17d20170b59da18cb97404ab8fedf01c5e517e401bced6d705188c9f40"
+  },
+  "templates": [
+    {
+      "name": "alcyone", "version": "0.1.0", "source": "typesetter",
+      "fonts": ["Roboto Flex"]
+    },
+    {
+      "name": "diatypst", "version": "0.9.2", "source": "typesetter"
+    },
+    {
+      "name": "invar", "version": "0.1.0", "source": "typesetter",
+      "fonts": ["Roboto Flex"]
+    },
+    {
+      "name": "meliora", "version": "0.1.0", "source": "typesetter",
+      "fonts": ["Liberation Serif"]
+    },
+    {
+      "name": "metropole-report", "version": "0.2.0", "source": "typesetter",
+      "fonts": ["Source Code", "Source Sans", "Source Serif"]
+    },
+    {
+      "name": "basic-resume", "version": "0.2.10",
+      "sha256": "4fa79549c704bc982576a65d0d4bc92e43169eac010c7ca8338c868b8ae2d46c"
+    },
+    {
+      "name": "celluloid", "version": "0.1.0",
+      "sha256": "f87054beb6e216a93a0aaeecff9ce58f256d6088f5dfe40ad29dd2f4cf23352f"
+    },
+    {
+      "name": "chef-cookbook", "version": "0.3.0", "path": "docs/template",
+      "sha256": "8e4bb3d2da3846919e1629fb1509b53093d0bcdc5673d0d9f5f3e6bab2438b32"
+    },
+    {
+      "name": "cram-snap", "version": "0.2.2",
+      "sha256": "508487a85416df9c95afa39ed48574113fb74d9ce4cbe022c211696a7004f653"
+    },
+    {
+      "name": "dashing-dept-news", "version": "0.1.1",
+      "sha256": "898a0f0d1fb315b38a17b58424a695c1552f89329fee11dc455995e3b5576c5c"
+    },
+    {
+      "name": "minimalbc", "version": "0.0.1",
+      "sha256": "bef0dd690ef94eb5ab69c664d923df9e8a3f166e9a5246384fa8aabea8892234"
+    },
+    {
+      "name": "stagehand", "version": "0.2.0",
+      "sha256": "4ebe51a538a73768a58321f507aba8f36d234104da4e16239b5f94c0c6f4aa87"
+    },
+    {
+      "name": "tieflied", "version": "0.2.2",
+      "sha256": "fb66b25ff89b1e89690bc35a720368e13eb0a59fe33d49d75497a33dc2b3ccd0"
+    },
+    {
+      "name": "charged-ieee", "version": "0.1.4",
+      "sha256": "ae040669d934fe01915c1a781a5e69db9ebdcab9839f6cd9c73294973882ceca"
+    },
+    {
+      "name": "classic-jmlr", "version": "0.7.0",
+      "sha256": "b60f31846212f9a755356205d6068ba1ff2abd280d1526798f7f55426f16d361"
+    },
+    {
+      "name": "bloated-neurips", "version": "0.8.0",
+      "sha256": "4c22bb1fb57b67ad6eb03507856440207d57323242ea13e9ab3f667828f9ae6b"
+    },
+    {
+      "name": "classic-msc-thesis", "version": "0.1.0",
+      "sha256": "a0e1301751b25d5fee4c57bb742d0d079551f3a229aa7f5b1abe4845efdd03e2"
+    },
+    {
+      "name": "easy-paper", "version": "0.2.2",
+      "sha256": "3edc7c02d657b1728a7b68990348a94d827f9e6ea7e64b178e31bcbe43bc9c38",
+      "fonts": ["Noto Sans SC"]
+    },
+    {
+      "name": "simple-cv", "version": "0.1.0",
+      "sha256": "70a0c893284c633d07fa51b111cf27fba1f7b7ba9cd40b25e02fa1a8806a3a03"
+    },
+    {
+      "name": "modern-resume", "version": "1.0.0",
+      "sha256": "69da42db81448a2dfa8cdface5523695fd0928089524df405be8969669df900f"
+    },
+    {
+      "name": "ats-friendly-resume", "version": "0.1.1",
+      "sha256": "4c030991242b12c607c3db1bb846505e178f43454f9fd7c52bd431047c0360b1"
+    },
+    {
+      "name": "crisp-cv", "version": "1.0.0",
+      "sha256": "d8b1f06d6f3fa960cb1665307d97262a03ec271668edb34e3e39690f0b2122f9"
+    },
+    {
+      "name": "minimal-presentation", "version": "0.7.0",
+      "sha256": "98a022c9469454c0c526203745f805ee545f8c342692717ab5cd8353318eed2e"
+    },
+    {
+      "name": "slydst", "version": "0.1.5",
+      "sha256": "8247d9acccbd925f82341637f74628662d26fa25258d28ee527ab0e7cef4fdd0"
+    },
+    {
+      "name": "modern-class-presentation", "version": "0.1.0",
+      "sha256": "57e64d6642146ca03c4e4603194640e5e48f95a043d7fe4797d8f6d24699efcf"
+    },
+    {
+      "name": "typslides", "version": "1.4.0",
+      "sha256": "cd760dddf35bc367ca770fbabdf437390cd7fee205b3204d88118220a25fa28f"
+    },
+    {
+      "name": "breezy-report", "version": "0.1.0",
+      "sha256": "a74a2c5cad38161a1e8d983c242728f70ca08c689b3561a52c019c10faa7a541"
+    },
+    {
+      "name": "modern-project-report", "version": "0.1.0",
+      "sha256": "0206dae2f23510670af8909d985228ad17b109e1ba84b6acd9630cdf35a88c64"
+    },
+    {
+      "name": "minerva-report-fcfm", "version": "0.2.2",
+      "sha256": "0708cf468af3bf45c48676906e688dc6a595dda021ddf9ffdefdb566c3c4ca80"
+    },
+    {
+      "name": "simple-soc-report", "version": "0.1.0",
+      "sha256": "bd9cf5f166a1464f8d31f1390ebecb778e980269fc73a77a204ebb25bb2f3da9",
+      "fonts": ["Noto Sans SC"]
+    },
+    {
+      "name": "invoice-maker", "version": "1.1.0",
+      "sha256": "d53e485c672acbf77e6a948938aae52dee22013851063584ac6901489c3308a5"
+    },
+    {
+      "name": "letter-pro", "version": "3.0.0", "path": "template/src",
+      "sha256": "428efc3d52a0b1b3a32ef3bed7dacac0327f66b4348c5dee2a50bb0a30dde3af"
+    },
+    {
+      "name": "appreciated-letter", "version": "0.1.0",
+      "sha256": "d12b3d9480b5ed25b59211bbba7d9ae8deb84b8d5cf9652a66a44ea623db246f"
+    },
+    {
+      "name": "orange-book", "version": "0.7.1",
+      "sha256": "76ee4c0eda69b27c4100d4d796a7ebff6d5b9e5ab7d35c09de912abdd5f0fa3f"
+    },
+    {
+      "name": "classicthesis", "version": "0.1.0",
+      "sha256": "6e08cf8fb108b272aebda82f91202cb9399325bd9373317b3b4f93a285e0e309"
+    },
+    {
+      "name": "wonderous-book", "version": "0.1.2",
+      "sha256": "8037aaf2c409b1d208d19490dbf548923b137427f9a3b78ce219861dc6df4534"
+    },
+    {
+      "name": "araby-book", "version": "0.2.0",
+      "sha256": "b619733076ed213b86d258163d6dcf07ec71bee31ed267102abf5a62546421b7",
+      "fonts": ["Amiri"]
+    },
+    {
+      "name": "zhaji", "version": "0.1.0",
+      "sha256": "65bbc722732ff602aa0bf49a2733d1f048f243e11b7bd7ca993768561a86ebe8",
+      "fonts": ["Noto Sans SC"]
+    },
+    {
+      "name": "basic-report", "version": "0.5.0",
+      "sha256": "cbb44256da2119cc0d56c54d551ca78573a88cbb61db2345e45631469f610b0f",
+      "dependencies": ["hydra:0.6.2", "oxifmt:1.0.0"],
+      "fonts": ["Vollkorn"]
+    },
+    {
+      "name": "gh-minimal-slides", "version": "0.1.0",
+      "sha256": "69b4d75daf15856ce5d5a7a13ee74bd310755b324600611d710033c9a52d4f03",
+      "dependencies": ["touying:0.7.3"],
+      "fonts": ["Inter", "JetBrains Mono"]
+    },
+    {
+      "name": "bookly", "version": "5.3.1",
+      "sha256": "d21aa2a7eda9b50a97b7f4e83d6f103e5d545957f308d50ef2fad89d51356f2b",
+      "dependencies": ["equate:0.3.3", "hydra:0.6.3", "marginalia:0.3.1", "oxifmt:1.0.0", "showybox:2.0.4", "suboutline:0.3.1", "subpar:0.2.2", "unichar:0.4.0"],
+      "fonts": ["Lato"]
+    },
+    {
+      "name": "basic-cv-with-photo", "version": "0.2.11",
+      "sha256": "b2867e2eb428a1600aa5bcc2ab7b26a7eb9b6d52741505d3be6df9e6afe69ccd",
+      "dependencies": ["scienceicons:0.1.0"]
+    },
+    {
+      "name": "classy-german-invoice", "version": "0.3.2",
+      "sha256": "d3774fece44c7f94c7ebdd8f365c575808858f9f2f9f12034f32c9d879a123df",
+      "dependencies": ["cades:0.3.1", "ibanator:0.1.0", "jogs:0.2.4"]
+    },
+    {
+      "name": "clean-math-paper", "version": "0.2.8",
+      "sha256": "6dfd5c48a57d3f4166e3ce5bf2f361ec55a4364846f3dfeecc3feedcb22ba3ea",
+      "dependencies": ["great-theorems:0.1.2", "i-figured:0.2.4", "rich-counters:0.2.2"]
+    },
+    {
+      "name": "charged-vde", "version": "1.0.0",
+      "sha256": "55610cae4e38edc1b8a362084925b38dc007c54923e448c224a28608e260eb66",
+      "dependencies": ["linguify:0.4.2"]
+    },
+    {
+      "name": "classic-unipi-thesis", "version": "0.1.0",
+      "sha256": "c7a1c88ea02aabe153214bc8987675eac47cdc60a2898a929aaef039d8828e73",
+      "dependencies": ["elembic:1.1.1", "i-figured:0.2.4", "lilaq:0.6.0", "tiptoe:0.4.0", "zero:0.6.1"]
+    },
+    {
+      "name": "simple-ntnu-report", "version": "0.1.3",
+      "sha256": "78b5bdbf053120b73d4c17efd5ec5a95ff62f0b711bef9f328b2e64863778b80",
+      "dependencies": ["codly:1.3.0", "codly-languages:0.1.10", "icu-datetime:0.2.2", "swank-tex:0.1.0", "zero:0.7.1"]
+    },
+    {
+      "name": "ntnu-physics-report-replica", "version": "0.1.0",
+      "sha256": "be6136832c6ef818af6adac6e0fc0befe4de55c309fad69eca249b3772e7e345"
+    },
+    {
+      "name": "clean-math-presentation", "version": "0.1.1",
+      "sha256": "712b42498edfb388d6c9a0aae7fade35b8ddcdd7ccf938931f764a957c4fe284",
+      "dependencies": ["great-theorems:0.1.1", "touying:0.5.5"]
+    },
+    {
+      "name": "touying-aqua", "version": "0.8.1", "entryImport": "touying:0.8.1",
+      "sha256": "7e2d64469e215d5e01792af367bb536312cd96625c3c4b9855186492497cd1dd",
+      "dependencies": ["touying:0.8.1", "uniwarn:0.1.1"]
+    },
+    {
+      "name": "touying-simpres", "version": "0.2.0",
+      "sha256": "5481e28cd1001651bce37d6bd6d8e0fbc5bc16d7f75875bbeb4c0001e596e1a2",
+      "dependencies": ["cetz:0.5.2", "oxifmt:1.0.0", "touying:0.7.4", "uniwarn:0.1.1"],
+      "fonts": ["Source Code", "Source Sans"]
+    },
+    {
+      "name": "barbet-slides", "version": "0.2.1",
+      "sha256": "331625d7770c3bdd3b33daba49fc63c51e7ca3946efa8e6c3fd17de2aa183da7",
+      "dependencies": ["typslides:1.4.0"],
+      "fonts": ["Noto Sans TC"]
+    },
+    {
+      "name": "dudi-colorful-slides", "version": "0.1.0",
+      "sha256": "f9004e4a03a5c7db046fc1f3e3186e93ec01c72933a096bc71fbb1bfb5a21cdf"
+    },
+    {
+      "name": "neat-book", "version": "0.1.0",
+      "sha256": "7bb9083f84d8153c63b27387f65ff6383d00c6625701b7c6d204efdaf20605a1",
+      "dependencies": ["algorithmic:1.0.7", "codly:2.0.0", "codly-languages:0.1.10", "elembic:1.1.1", "octique:0.1.1", "showybox:2.0.4", "theorion:0.6.0"],
+      "fonts": ["Noto Serif SC", "Noto Serif KR"]
+    },
+    {
+      "name": "latexy-book", "version": "0.0.4",
+      "sha256": "f140613220e5e93d5bb03003729a56836ac8f9c067e3b208dfdf0614eefb0e1b",
+      "dependencies": ["cetz:0.5.2", "oxifmt:1.0.0"],
+      "fonts": ["Noto Serif SC"]
+    },
+    {
+      "name": "min-book", "version": "1.5.1",
+      "sha256": "8c2c6e4f3b14c8d5c976b85f976f4522e8fc54f0ede614d0aeee47e2bbcfdbd4",
+      "dependencies": ["nexus-tools:0.1.0", "numbly:0.1.0", "transl:0.2.0"],
+      "fonts": ["Alice", "Cinzel"]
+    },
+    {
+      "name": "craken-book", "version": "0.2.0", "entrypoint": "book.typ",
+      "sha256": "17ca96cfdd4eb6dd75534270929f8a742551dcf786952cc87d1e3b4a75344536"
+    },
+    {
+      "name": "classic-uni-thesis", "version": "0.1.0",
+      "sha256": "1f37e6cdea480cd514a4bd1d795f1a0e7508a01edcbf10a15d90094028600ef5"
+    },
+    {
+      "name": "gakusyun-doc", "version": "1.0.0",
+      "sha256": "b01eedff1e399ed361fdf9979010ab5224e99d3aef179e13cb7a01a5d22ea185",
+      "dependencies": ["pointless-size:0.1.2", "zebraw:0.6.1"],
+      "fonts": ["Noto Serif SC", "JetBrains Mono"]
+    },
+    {
+      "name": "shiyin-reader", "version": "0.2.0",
+      "sha256": "2fafef2e1be021565698631b2cc8157c24e3b21d06e1ef838fc7f92f4482efc7",
+      "fonts": ["Noto Serif SC"]
+    },
+    {
+      "name": "hadronic-rirekisho", "version": "0.1.1",
+      "sha256": "9f351f85a3ac5a6fcbaea5882951c37053b51049b09d3fb4d0a8434b3d3afa79",
+      "fonts": ["Noto Serif JP"]
+    },
+    {
+      "name": "rasko-europass", "version": "1.0.0",
+      "sha256": "2fed78e6c22f538980a661bfed0e3b423fa2e71fd9a4f29a780f4d82d8019db6",
+      "fonts": ["Open Sans"]
+    },
+    {
+      "name": "elegant-paper", "version": "0.1.0",
+      "sha256": "7ae1b4bde9e578a1c793430eeb9fbc03eb3f6c38136c04bc8a1e8ad97971de78",
+      "dependencies": ["zh-kit:0.1.0"],
+      "fonts": ["Noto Sans SC", "Inter", "JetBrains Mono"]
+    }
+  ]
+}
